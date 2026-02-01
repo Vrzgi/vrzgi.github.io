@@ -68,7 +68,7 @@ I'm always learning and experimenting with new tools—especially AI, which I'm 
 
 ### Software Engineer
 **Chimzy** | [LinkedIn](https://www.linkedin.com/company/110387271/)  
-**Full-time** | June 2025 - Present (7 months)  
+**Full-time** | June 2025 - Present
 📍 Manchester, England, United Kingdom · Remote
 
 - Built and maintained backend modules with NestJS and TypeScript, creating a modular architecture for scalability, maintainability and future microservices expansion

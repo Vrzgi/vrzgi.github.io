@@ -17,7 +17,7 @@ const experiences: Job[] = [
     company: 'Chimzy',
     companyUrl: 'https://www.linkedin.com/company/110387271/',
     type: 'Full-time',
-    period: 'June 2025 - Present (7 months)',
+    period: 'June 2025 - Present',
     location: 'Manchester, England, United Kingdom · Remote',
     description: [
       'Built and maintained backend modules with NestJS and TypeScript, creating a modular architecture for scalability, maintainability and future microservices expansion',
