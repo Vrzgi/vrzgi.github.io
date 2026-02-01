@@ -12,7 +12,7 @@ const projects: Project[] = [
   {
     title: 'Chimzy E-Commerce Platform',
     description: 'A comprehensive e-commerce backend system built with NestJS, featuring advanced product search with Elasticsearch, inventory management, multi-vendor support, and real-time analytics. Includes authentication, authorization, file storage, and webhook integrations.',
-    technologies: ['NestJS', 'PostgreSQL', 'Elasticsearch', 'Redis', 'OAuth2', 'Docker'],
+    technologies: ['NestJS', 'PostgreSQL', 'Elasticsearch', 'Redis', 'OAuth2', 'Prometheus', 'Grafana', 'Docker'],
     link: 'https://www.linkedin.com/company/110387271/',
     linkType: 'linkedin'
   },

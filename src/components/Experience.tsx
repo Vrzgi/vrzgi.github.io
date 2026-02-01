@@ -1,4 +1,4 @@
-import { Briefcase, MapPin, Calendar } from 'lucide-react';
+import { MapPin, Calendar } from 'lucide-react';
 
 interface Job {
   title: string;
@@ -25,10 +25,11 @@ const experiences: Job[] = [
       'Integrated Elasticsearch for faster and more precise data searching for Products and Shops',
       'Implemented Redis caching for lesser load on DB and quicker return time for frequently accessed data',
       'Implemented a configurable logging system with Elasticsearch and Kibana for monitoring and observability',
+      'Set up Prometheus and Grafana for comprehensive metrics collection, visualization, and alerting to monitor system performance and health',
       'Supported the implementation of MinIO for object storage for media and file management',
       'Manage and coordinate the development team with the Product Owner to prioritize clear requirements for functionality to make sure the features meet the technology and business needs'
     ],
-    technologies: ['NestJS', 'PostgreSQL', 'Redis', 'OAuth2', 'Elasticsearch', 'Kibana', 'Docker', 'RBAC', 'Jest']
+    technologies: ['NestJS', 'PostgreSQL', 'Redis', 'OAuth2', 'Elasticsearch', 'Kibana', 'Prometheus', 'Grafana', 'Docker', 'RBAC', 'Jest']
   },
   {
     title: 'Software Engineer',

@@ -76,10 +76,11 @@ I'm always learning and experimenting with new tools—especially AI, which I'm 
 - Integrated Elasticsearch for faster and more precise data searching for Products and Shops
 - Implemented Redis caching for lesser load on DB and quicker return time for frequently accessed data
 - Implemented a configurable logging system with Elasticsearch and Kibana for monitoring and observability
+- Set up Prometheus and Grafana for comprehensive metrics collection, visualization, and alerting to monitor system performance and health
 - Supported the implementation of MinIO for object storage for media and file management
 - Manage and coordinate the development team with the Product Owner to prioritize clear requirements for functionality to make sure the features meet the technology and business needs
 
-**Technologies:** NestJS, PostgreSQL, Redis, OAuth2, Elasticsearch, Kibana, Object Storage, Docker, Modular Monolith, Facade Design, Role-Based Access Control (RBAC), Jest
+**Technologies:** NestJS, PostgreSQL, Redis, OAuth2, Elasticsearch, Kibana, Prometheus, Grafana, Object Storage, Docker, Modular Monolith, Facade Design, Role-Based Access Control (RBAC), Jest
 
 ---
 
@@ -148,7 +149,7 @@ Teaching Assistant for Data Structures and Computer Basics & Programming across 
 ### Chimzy E-Commerce Platform
 A comprehensive e-commerce backend system built with NestJS, featuring advanced product search with Elasticsearch, inventory management, multi-vendor support, and real-time analytics. Includes authentication, authorization, file storage, and webhook integrations.
 
-**Technologies:** NestJS, PostgreSQL, Elasticsearch, Redis, OAuth2, Docker  
+**Technologies:** NestJS, PostgreSQL, Elasticsearch, Redis, OAuth2, Prometheus, Grafana, Docker  
 **Link:** [LinkedIn Company Page](https://www.linkedin.com/company/110387271/)
 
 ---
