@@ -17,7 +17,7 @@ export default function Hero() {
               Hamid Reza Vorezgi Nejad
             </h1>
             <p className="text-2xl md:text-3xl text-cyan-400 mb-6">
-              Back-End Developer | Software Engineer | NodeJS
+              Software Engineer | Back-End Developer
             </p>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl">
               Passionate about building scalable backend systems. My goal is to ship things that work well,
