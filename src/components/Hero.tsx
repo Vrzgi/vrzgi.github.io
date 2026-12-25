@@ -17,11 +17,10 @@ export default function Hero() {
               Hamid Reza Vorezgi Nejad
             </h1>
             <p className="text-2xl md:text-3xl text-cyan-400 mb-6">
-              Software Engineer | Back-End Developer
+              Backend Developer (Node.js / NestJS) | API Gateways | Building AI-integrated systems
             </p>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl">
-              Passionate about building scalable backend systems. My goal is to ship things that work well,
-              are easy to maintain, and make a meaningful difference.
+              I build backend systems — APIs, databases, caching, search and observability. Currently I'm co-founding a pre-launch AI customer support platform.
             </p>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">
               <a

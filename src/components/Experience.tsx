@@ -13,21 +13,36 @@ interface Job {
 
 const experiences: Job[] = [
   {
-    title: 'Software Engineer',
+    title: 'Co-Founder',
+    company: 'Stealth Startup',
+    companyUrl: 'https://www.linkedin.com/in/vrzgi/',
+    type: 'Full-time',
+    period: 'July 2026 - Present',
+    location: 'Mashhad, Razavi Khorasan, Iran · Remote',
+    description: [
+      'One of four co-founders building a pre-launch AI customer support platform. Businesses connect their own channels and documents, customise how their chatbot behaves and what tone it answers in, and let it reply to customers automatically',
+      'Multi-tenant workspaces with role-based access, so each business\'s data and knowledge stay isolated',
+      'Instagram integration through the official API: automated replies to DMs and comments, plus owner-scheduled posts',
+      'Website widget and WordPress plugin channels, with a public API for integrations',
+      'Document and URL ingestion with retrieval over each workspace\'s own knowledge base',
+      'Webhook processing with signature verification and idempotent event handling, background workers, and production monitoring'
+    ],
+    technologies: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'Instagram API', 'Webhooks', 'RAG']
+  },
+  {
+    title: 'Lead Backend Developer & Product Manager',
     company: 'Chimzy',
     companyUrl: 'https://www.linkedin.com/company/110387271/',
     type: 'Full-time',
-    period: 'June 2025 - Present',
+    period: 'June 2025 - June 2026',
     location: 'Manchester, England, United Kingdom · Remote',
     description: [
-      'Built and maintained backend modules with NestJS and TypeScript, creating a modular architecture for scalability, maintainability and future microservices expansion',
-      'Optimized and wrote efficient PostgreSQL queries for better database performance and consistent data access throughout the platform',
-      'Integrated Elasticsearch for faster and more precise data searching for Products and Shops',
-      'Implemented Redis caching for lesser load on DB and quicker return time for frequently accessed data',
-      'Implemented a configurable logging system with Elasticsearch and Kibana for monitoring and observability',
-      'Set up Prometheus and Grafana for comprehensive metrics collection, visualization, and alerting to monitor system performance and health',
-      'Supported the implementation of MinIO for object storage for media and file management',
-      'Manage and coordinate the development team with the Product Owner to prioritize clear requirements for functionality to make sure the features meet the technology and business needs'
+      'Managed a cross-functional team of backend, frontend, UI/UX and DevOps engineers and was the main point of contact with the client',
+      'Built backend modules with NestJS and TypeScript in a modular structure, so the system could grow into separate services later',
+      'Wrote and optimised PostgreSQL queries for database performance and consistent data access',
+      'Added Elasticsearch search for products and shops, and Redis caching for frequently accessed data',
+      'Set up logging with Elasticsearch and Kibana, and monitoring and alerts with Prometheus and Grafana',
+      'Worked on file and media storage with MinIO'
     ],
     technologies: ['NestJS', 'PostgreSQL', 'Redis', 'OAuth2', 'Elasticsearch', 'Kibana', 'Prometheus', 'Grafana', 'Docker', 'RBAC', 'Jest']
   },

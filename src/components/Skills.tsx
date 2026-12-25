@@ -1,9 +1,9 @@
 export default function Skills() {
-  const topSkills = ['JavaScript', 'Node.js', 'NestJS'];
+  const topSkills = ['NestJS', 'TypeScript', 'PostgreSQL'];
 
   const skills = [
-    'TypeScript', 'Express.js', 'TypeORM', 'PostgreSQL', 'Redis',
-    'Elasticsearch', 'Docker', 'RESTful APIs', 'JWT Authentication',
+    'Node.js', 'Express.js', 'TypeORM', 'PostgreSQL', 'Redis',
+    'Elasticsearch', 'Prometheus', 'Grafana', 'Docker', 'RESTful APIs', 'JWT Authentication',
     'OAuth2', 'Session Management', 'MinIO / S3', 'Microservices',
     'Event-Driven Architecture', 'API Gateway', 'gRPC', 'WebSockets',
     'LangChain', 'RAG', 'Git', 'Jest', 'CI/CD', 'Kibana'

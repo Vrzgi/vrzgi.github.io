@@ -7,14 +7,10 @@ export default function About() {
         <h2 className="text-4xl font-bold text-center mb-12 text-slate-900">About Me</h2>
         <div className="max-w-4xl mx-auto">
           <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-            I'm a back-end developer with 3+ years of experience developing APIs and backend services.
-            I enjoy complex problems and turning them into clean, scalable solutions, whether I'm working
-            solo or collaborating with a team. I care about the user experience behind the API and try to
-            design with empathy and long-term value in mind.
+            I'm a backend developer with 4+ years of experience, working mainly with Node.js, TypeScript and NestJS. My work focuses on backend systems — APIs, databases, caching, search and observability.
           </p>
           <p className="text-lg text-gray-700 mb-12 leading-relaxed">
-            I'm always learning and experimenting with new tools—especially AI, which I'm genuinely excited
-            about and see as a big part of how we'll build software in the coming years.
+            I spent close to two years on the API Gateway team at Part Software Group, then led the backend and product work on a remote e-commerce platform. Currently, I'm one of four co-founders building a pre-launch AI customer support platform where businesses can customise their chatbot's behaviour and knowledge and connect it to channels like Instagram and WordPress.
           </p>
 
           <div className="grid md:grid-cols-3 gap-8">

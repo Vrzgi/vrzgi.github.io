@@ -10,8 +10,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: 'AI Customer Support Platform (pre-launch)',
+    description: 'A platform where businesses connect their own channels and documents, customise how their chatbot behaves and what tone it answers in, and let it reply to customers automatically. Multi-tenant workspaces, Instagram integration through the official API, website widget and WordPress plugin, and retrieval over each workspace\'s own knowledge base.',
+    technologies: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'Instagram API', 'RAG', 'Webhooks'],
+    linkType: 'none'
+  },
+  {
     title: 'Chimzy E-Commerce Platform',
-    description: 'A comprehensive e-commerce backend system built with NestJS, featuring advanced product search with Elasticsearch, inventory management, multi-vendor support, and real-time analytics. Includes authentication, authorization, file storage, and webhook integrations.',
+    description: 'A remote e-commerce platform where I led the backend and product work and managed a cross-functional team. NestJS backend with PostgreSQL, Elasticsearch search for products and shops, Redis caching, MinIO file storage, and Prometheus/Grafana monitoring.',
     technologies: ['NestJS', 'PostgreSQL', 'Elasticsearch', 'Redis', 'OAuth2', 'Prometheus', 'Grafana', 'Docker'],
     link: 'https://www.linkedin.com/company/110387271/',
     linkType: 'linkedin'
@@ -23,33 +29,6 @@ const projects: Project[] = [
     link: 'https://www.linkedin.com/company/14048794/',
     linkType: 'linkedin'
   },
-  {
-    title: 'Startup Show',
-    description: 'Developed a website for startup registration and business plan submissions, providing full monitoring and review capabilities for evaluators. Built with MVC architecture for clean separation of concerns.',
-    technologies: ['PHP', 'HTML/CSS/JS', 'MySQL', 'MVC Architecture'],
-    link: 'https://github.com/Vrzgi/Startup-Show',
-    linkType: 'github'
-  },
-  {
-    title: 'Hotel Management System',
-    description: 'Created as an end-of-semester project for an advanced programming course, focusing on object-oriented C# to manage hotel rooms, guest check-ins, and check-outs. Demonstrates strong OOP principles and software design.',
-    technologies: ['C#', 'Object-Oriented Programming'],
-    link: 'https://github.com/Vrzgi/Hotel-Management-System',
-    linkType: 'github'
-  },
-  {
-    title: 'Memory Game',
-    description: 'Developed as a mid-term project for an advanced programming course, offering three different topics with varying levels of complexity. Built using C# and Microsoft Visual Studio.',
-    technologies: ['C#', 'Microsoft Visual Studio'],
-    link: 'https://github.com/Vrzgi/Memory-Game',
-    linkType: 'github'
-  },
-  {
-    title: 'Student Management System',
-    description: 'Designed as a programming course project to manage students\' information, courses, and grades using file system (no database). Demonstrates proficiency in C++ and file system operations.',
-    technologies: ['C++', 'File System'],
-    linkType: 'none'
-  }
 ];
 
 export default function Projects() {
