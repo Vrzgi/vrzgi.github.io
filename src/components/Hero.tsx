@@ -20,7 +20,7 @@ export default function Hero() {
               Backend Developer | Building AI-integrated systems
             </p>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl">
-              I build backend systems — APIs, databases, caching, search and observability. Currently I'm co-founding a pre-launch AI customer support platform.
+              I build backend systems with Node.js and NestJS — APIs, databases, caching, search and observability. These days I'm building a pre-launch AI customer support platform.
             </p>
             <div className="flex flex-wrap gap-4 justify-center md:justify-start">
               <a
