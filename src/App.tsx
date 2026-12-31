@@ -14,9 +14,9 @@ function App() {
       <Header />
       <Hero />
       <About />
-      <Skills />
       <Experience />
       <Projects />
+      <Skills />
       <Education />
       <Contact />
       <Footer />

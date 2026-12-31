@@ -17,7 +17,7 @@ export default function Hero() {
               Hamid Reza Vorezgi Nejad
             </h1>
             <p className="text-2xl md:text-3xl text-cyan-400 mb-6">
-              Backend Developer (Node.js / NestJS) | API Gateways | Building AI-integrated systems
+              Backend Developer | Building AI-integrated systems
             </p>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl">
               I build backend systems — APIs, databases, caching, search and observability. Currently I'm co-founding a pre-launch AI customer support platform.

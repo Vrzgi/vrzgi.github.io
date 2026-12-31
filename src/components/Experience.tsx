@@ -13,7 +13,7 @@ interface Job {
 
 const experiences: Job[] = [
   {
-    title: 'Co-Founder',
+    title: 'Software Engineer',
     company: 'Stealth Startup',
     companyUrl: 'https://www.linkedin.com/in/vrzgi/',
     type: 'Full-time',
@@ -30,14 +30,14 @@ const experiences: Job[] = [
     technologies: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'Instagram API', 'Webhooks', 'RAG']
   },
   {
-    title: 'Lead Backend Developer & Product Manager',
+    title: 'Software Engineer',
     company: 'Chimzy',
     companyUrl: 'https://www.linkedin.com/company/110387271/',
     type: 'Full-time',
     period: 'June 2025 - June 2026',
     location: 'Manchester, England, United Kingdom · Remote',
     description: [
-      'Managed a cross-functional team of backend, frontend, UI/UX and DevOps engineers and was the main point of contact with the client',
+      'Led the backend work and managed a cross-functional team of backend, frontend, UI/UX and DevOps engineers and was the main point of contact with the client',
       'Built backend modules with NestJS and TypeScript in a modular structure, so the system could grow into separate services later',
       'Wrote and optimised PostgreSQL queries for database performance and consistent data access',
       'Added Elasticsearch search for products and shops, and Redis caching for frequently accessed data',
@@ -54,7 +54,10 @@ const experiences: Job[] = [
     period: 'March 2025 - June 2025 (4 months)',
     location: 'Manchester, England, United Kingdom',
     description: [
-      'Continued development and enhancement of backend systems, contributing to the platform\'s growth and technical foundation'
+      'Joined the project part-time while finishing my role at Part Software Group',
+      'Worked with the client on requirements and the first version of the platform',
+      'Built backend features with NestJS and TypeScript',
+      'Moved to full-time in June 2025 and took the lead on the backend and product work'
     ],
     technologies: ['NestJS', 'PostgreSQL', 'Redis', 'OAuth2', 'Elasticsearch']
   },
@@ -92,25 +95,12 @@ const experiences: Job[] = [
     company: 'PeoplePerHour',
     companyUrl: 'https://www.linkedin.com/company/167584/',
     type: 'Freelance',
-    period: 'April 2021 - July 2023 (2 years 4 months)',
+    period: 'April 2022 - July 2023 (1 year 4 months)',
     location: 'Qaen, South Khorasan Province, Iran · Remote',
     description: [
       'Worked as a freelance web developer, delivering various web development projects and solutions for clients'
     ],
     technologies: ['Web Development', 'JavaScript']
-  },
-  {
-    title: 'Teaching Assistant',
-    company: 'Sistan and Baluchistan University',
-    companyUrl: 'https://www.linkedin.com/company/42124525/',
-    type: 'Part-time',
-    period: 'September 2016 - May 2019 (2 years 9 months)',
-    location: 'Zahedan County, Sistan and Baluchestan Province, Iran · On-site',
-    description: [
-      'Teaching Assistant for Data Structures and Computer Basics & Programming across six terms, supervised by Dr. Mohammad Hossein Sargolzaei and Dr. Asieh Ghanbarpour',
-      'Focused on helping students master core data structures and building strong CS fundamentals'
-    ],
-    technologies: ['Data Structures', 'Programming', 'Teaching']
   }
 ];
 
